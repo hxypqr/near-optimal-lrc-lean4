@@ -1,0 +1,75 @@
+Near optimal gap in the Lonely Runner Conjecture
+Local verification, 2026-12-26
+
+Lean (version 4.32.1, x86_64-w64-windows-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+mathlib 520045ab14e26149ee970e2e617ca04b09bde5d6
+Verified commit: 7000a8c039764d6f66e07bd2465fe7fcd6cd9a1b
+Verified tree: a63ef9812a7fe245a3cd6cca38bd274f5576686f
+
+Fresh checkout of the staged sources. All nine dependencies were supplied
+from local checkouts at their locked Git revisions. No project build
+artifacts were carried over. The public build commands are in README.md.
+
+Build, statement checks, axiom audit and kernel replay
+
+
+✔ [8655/8690] Built LRC.Coloring (4.4s)
+✔ [8656/8690] Built LRC.BoxSieve (6.7s)
+✔ [8657/8690] Built LRC.GraphBasic (11s)
+✔ [8658/8690] Built LRC.PairBasic (12s)
+✔ [8659/8690] Built LRC.DilationBasic (12s)
+✔ [8660/8690] Built LRC.Box (6.4s)
+✔ [8661/8690] Built LRC.GraphGW (14s)
+✔ [8662/8690] Built LRC.GraphScore (14s)
+✔ [8663/8690] Built LRC.Flag (14s)
+✔ [8664/8690] Built LRC.Circle (14s)
+✔ [8665/8690] Built LRC.Schur (14s)
+✔ [8666/8690] Built LRC.Pair (14s)
+✔ [8667/8690] Built LRC.Dilation (14s)
+✔ [8668/8690] Built LRC.GraphEncoding (12s)
+✔ [8669/8690] Built LRC.ConcentrationKernel (13s)
+✔ [8670/8690] Built LRC.Fiber (12s)
+✔ [8671/8690] Built LRC.Quality (12s)
+✔ [8672/8690] Built LRC.Extract (15s)
+✔ [8673/8690] Built LRC.GraphConcentrate (12s)
+✔ [8674/8690] Built LRC.ConcentrationBounds (13s)
+✔ [8675/8690] Built LRC.Oriented (11s)
+✔ [8676/8690] Built LRC.Measure (20s)
+✔ [8677/8690] Built LRC.Graph (11s)
+✔ [8678/8690] Built LRC.Concentration (11s)
+✔ [8679/8690] Built LRC.Spill (11s)
+✔ [8680/8690] Built LRC.Dense (12s)
+✔ [8681/8690] Built LRC.Proposition (13s)
+✔ [8682/8690] Built LRC.Avoidance (12s)
+✔ [8683/8690] Built LRC.TypeII (12s)
+✔ [8684/8690] Built LRC.Sparse (13s)
+✔ [8685/8690] Built LRC.Many (12s)
+✔ [8686/8690] Built LRC.TypeI (12s)
+✔ [8687/8690] Built LRC.Main (12s)
+✔ [8688/8690] Built LRC.Transfer (12s)
+✔ [8689/8690] Built LRC (10s)
+Build completed successfully (8690 jobs).
+LRC.theorem_1_1 :
+  ∃ c, 0 < c ∧ ∀ (W : Finset ℕ), (∀ v ∈ W, 0 < v) → ∀ (hn : 2 ≤ W.card), (1 + c) / (2 * ↑W.card) < LRC.ML W ⋯
+LRC.lonely_time :
+  ∃ c,
+    0 < c ∧
+      ∀ (W : Finset ℕ),
+        (∀ v ∈ W, 0 < v) → 2 ≤ W.card → ∃ t ∈ Set.Ioc 0 1, ∀ v ∈ W, ∀ (z : ℤ), (1 + c) / (2 * ↑W.card) < |↑v * t - ↑z|
+'LRC.ML_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.lonely_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.positive_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.typeII_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.interval_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.Dilation.line_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.Dilation.circle_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.spillover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.corollary_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.Graph.greenWalker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.proposition_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LRC.theorem_7_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 35 modules and 543 declarations, including 407 theorem declarations (generated declarations included).
+All axiom dependencies belong to [propext, Classical.choice, Quot.sound].
+Replaying 543 logical declarations from 35 modules, excluding 0 generated helpers.
+Kernel replay into mathlib succeeded, including LRC.theorem_1_1.
